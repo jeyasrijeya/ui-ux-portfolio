@@ -135,6 +135,25 @@ header nav a:hover {
 .btn:hover {
     background-color: #0056b3;
 }
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.skill {
+    background-color: #007bff; /* violet */
+    color: white;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+}
+.skill:hover {
+    background-color: #0056b3;
+}
+
 
 /* Contact & Social Links */
 .social-links a {
